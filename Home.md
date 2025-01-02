@@ -1,4 +1,4 @@
-Welcome to the dustclsys wiki!
+Welcome to the dustclsys (Dust Collection System) wiki!
 
 I built the electronics back in 2018, and shelved the project due to life events, work, etc. I also planned to rearrange my shop, so was not sure where this would fit in the change up.
 

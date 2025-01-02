@@ -8,4 +8,4 @@ To Do:
 
 1. Add images of the project
 2. Diagram the wiring, etc.
-3. Add links to my website where I've detailed the build (as much as possible)
+3. Add links to my website where I've detailed the build (as much as possible) [Dust Collection System](https://tbadger.com/dust-collection-system)
